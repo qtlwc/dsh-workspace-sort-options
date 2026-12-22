@@ -1,0 +1,3 @@
+- insert:
+    - id: workspace-sort-options
+      name: '@local/dsh-workspace-sort-options'

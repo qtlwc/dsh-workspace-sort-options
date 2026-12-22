@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace sort options",
+    "description": "Adds Last prompt and Last response to the Order by section of the sidebar View options menu. Each workspace is ranked newest first by the maximum last user prompt timestamp or maximum last assistant response timestamp across its currently visible filtered sessions. Workspaces without matching timestamps sort after those that have them, and Ungrouped stays last. The flat list view has no workspace groups, and nested tree views sort sibling workspaces at each level. Turning the plugin off restores built-in workspace ordering.",
+    "detail": "docs/DETAIL.md"
+  }
+}
