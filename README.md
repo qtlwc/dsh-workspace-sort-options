@@ -15,7 +15,7 @@ DeepSeek Harness (DSH) 插件：为 Web 侧边栏的工作区排序新增两个�
 
 ## 安装
 
-要求 DSH `^0.3.0-rc.4`。在 DSH 中通过 `plugin_manager` 安装本目录（`link:` 方式），或将本仓库克隆到本地后安装并启用 `@local/dsh-workspace-sort-options`。
+要求 DSH `^0.3.0-rc.4 || ^0.4.0-rc.1`。在 DSH 中通过 `plugin_manager` 安装本目录（`link:` 方式），或将本仓库克隆到本地后安装并启用 `@local/dsh-workspace-sort-options`。
 
 ## 工作原理
 

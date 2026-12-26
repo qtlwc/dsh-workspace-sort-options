@@ -15,7 +15,7 @@ Open the sidebar "View options" menu and pick "Last prompt" or "Last response" a
 
 ## Installation
 
-Requires DSH `^0.3.0-rc.4`. Install this directory via `plugin_manager` (`link:` style), or clone the repo and install and enable `@local/dsh-workspace-sort-options`.
+Requires DSH `^0.3.0-rc.4 || ^0.4.0-rc.1`. Install this directory via `plugin_manager` (`link:` style), or clone the repo and install and enable `@local/dsh-workspace-sort-options`.
 
 ## How it works
 

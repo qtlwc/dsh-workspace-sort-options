@@ -63,15 +63,15 @@ window.__ModuleLoader__.load({
     ]);
     const ORDER_BY_LABELS = new Set([
       '排序方式', 'Order by', '並び順', 'Ordenar por',
-      'Commander par', 'Bestellen nach', 'Заказать по', 'Encomendar por',
+      'Commander par', 'Bestellen nach', 'Заказать по', 'Сортировать по', 'Encomendar por',
     ]);
     const FILTER_BY_LABELS = new Set([
       '筛选会话', 'Filter sessions', 'セッションを絞り込む', 'Filtrar sesiones',
-      'Filtrer les sessions', 'Sitzungen filtern', 'Фильтровать сеансы', 'Filtrar sessões',
+      'Filtrer les sessions', 'Sitzungen filtern', 'Фильтровать сеансы', 'Фильтровать сессии', 'Filtrar sessões',
     ]);
     const ORDER_MANUAL_LABELS = new Set([
       '手动排序', 'Manual', '手動', 'manuales',
-      'Manuel', 'Handbuch', 'Руководство', 'Manuais',
+      'Manuel', 'Handbuch', 'Руководство', 'Вручную', 'Manuais',
     ]);
     const ORDER_UPDATED_LABELS = new Set([
       '最近更新', 'Last updated', '最終更新', 'Última actualización',
@@ -588,6 +588,7 @@ window.__ModuleLoader__.load({
         sessionVisible,
         resolveSessionTimestamp,
         resolveMenuLabels,
+        findViewOptionsMenuParts,
         parsePrefs,
         parseWorkspaceView,
         summarizeTimestamps,

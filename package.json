@@ -1,11 +1,11 @@
 {
   "name": "@local/dsh-workspace-sort-options",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "Adds Last prompt and Last response workspace sort options to the sidebar view options menu, ordering workspaces newest first by their visible filtered sessions.",
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",
